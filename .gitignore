@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+install/
+venv/
+venvpip/
+.env
+
+dataset/
+model/*.pth
+opencv-contrib-python/
+dataset/
+install/
+venv/
+venvpip/
+__pycache__/
+*.pyc
+*.pth
